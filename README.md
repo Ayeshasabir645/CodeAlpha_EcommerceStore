@@ -130,4 +130,4 @@ Open http://localhost:5173
 4. Add env var: `VITE_API_URL=https://your-render-app.onrender.com`
 
 ---
-Built by [Your Name] — CodeAlpha Full Stack Internship
+Built by [Ayesha Sabir] — CodeAlpha Full Stack Internship
